@@ -18,7 +18,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -42,82 +42,94 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
-  <a class="bar-name" href="#whoami">cedrick<span>@rushinga</span></a>
-  <nav class="ws" aria-label="Sections">
-    <a href="#whoami" title="whoami"><b>1</b><span>whoami</span></a>
-    <a href="#experience" title="experience"><b>2</b><span>experience</span></a>
-    <a href="#education" title="education"><b>3</b><span>education</span></a>
-    <a href="#skills" title="skills"><b>4</b><span>skills</span></a>
-    <a href="#projects" title="projects"><b>5</b><span>projects</span></a>
-    <a href="#contact" title="contact"><b>6</b><span>contact</span></a>
-  </nav>
-  <div class="bar-right">
-    <button id="theme" class="theme" type="button" aria-label="Switch to light theme">◐ light</button>
-    <time id="clock" class="clock" aria-label="Local time in Kigali">--:--</time>
+  <div class="bar-inner">
+    <a class="bar-name" href="#whoami">Cedrick<span> Rushinga</span></a>
+    <nav class="ws" aria-label="Sections">
+      <a href="#experience"><b>1</b> Experience</a>
+      <a href="#education"><b>2</b> Education</a>
+      <a href="#skills"><b>3</b> Skills</a>
+      <a href="#projects"><b>4</b> Projects</a>
+      <a href="#contact"><b>5</b> Contact</a>
+    </nav>
+    <div class="bar-right">
+      <time id="clock" class="clock" aria-label="Local time in Kigali">--:--</time>
+      <button id="theme" class="theme" type="button" aria-label="Switch to light theme">Light</button>
+    </div>
   </div>
 </header>
 
-<main id="main" class="tiles">
+<main id="main" class="wrap">
   <section id="whoami" class="tile hero">
-    <p class="tile-label">~/whoami</p>
     <p class="cmd"><span class="ps1">cedrick@rushinga:~$</span> <span id="typed" data-text="whoami">whoami</span><span class="cursor" aria-hidden="true"></span></p>
     <h1>Cedrick Ashimwe Rushinga</h1>
     <p class="headline">AI-augmented full-stack developer &middot; SEO, GEO &amp; AEO expert &middot; based in Kigali, Rwanda</p>
-    <p>Developer focused on coding and AI, and an expert in SEO, GEO and AEO who helps websites get found on Google and in AI search. Former coding &amp; tech instructor who loves explaining complex things clearly.</p>
-  </section>
-
-  <section id="experience" class="tile">
-    <p class="tile-label">experience.log</p>
-    <ol class="log">
-      <li><span class="when">Nov 2026 &ndash; present</span><h2>AI-augmented Junior Full-Stack Developer</h2><p class="at">1000HILLS AGENCY</p></li>
-      <li><span class="when">~2.5 yrs &middot; up to Oct 2026</span><h2>Coding &amp; Tech Instructor</h2><p class="at">Taught at universities and high schools</p></li>
-    </ol>
-  </section>
-
-  <section id="education" class="tile">
-    <p class="tile-label">education.txt</p>
-    <ol class="log">
-      <li><span class="when">2026</span><h2>BSc in Information Technology (Networking)</h2><p class="at">Adventist University of Central Africa (AUCA) &mdash; completed 2026</p></li>
-      <li><span class="when">High school</span><h2>Mathematics, Physics and Computer Science</h2></li>
-    </ol>
-  </section>
-
-  <section id="skills" class="tile wide">
-    <p class="tile-label">skills/</p>
-    <div class="skills">
-      <div>
-        <p class="note">Expert in</p>
-        <ul class="xp">
-          <li><b>SEO</b> Search Engine Optimization</li>
-          <li><b>GEO</b> Generative Engine Optimization: visibility in AI answers like ChatGPT, Gemini and Perplexity</li>
-          <li><b>AEO</b> Answer Engine Optimization</li>
-          <li><b>Visibility</b> making websites visible on Google and in AI search</li>
-        </ul>
-      </div>
-      <div>
-        <p class="note">Deep understanding of</p>
-        <ul class="chips">
-          <li>IoT</li><li>Programming</li><li>OOP</li><li>AI models &amp; the latest AI updates</li><li>Full-stack web development</li><li>Webflow</li>
-        </ul>
-      </div>
+    <p class="lead">Developer focused on coding and AI, and an expert in SEO, GEO and AEO who helps websites get found on Google and in AI search. Former coding &amp; tech instructor who loves explaining complex things clearly.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:ashimwerushingacedrick@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/cedrick-ashimwe-rushinga/" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/rushinga" rel="noopener">GitHub</a>
     </div>
   </section>
 
-  <section id="projects" class="tile">
-    <p class="tile-label">projects/</p>
+  <section id="experience" class="tile" aria-labelledby="h-exp">
+    <h2 id="h-exp" class="sec">Experience</h2>
+    <ol class="timeline">
+      <li>
+        <div class="row"><h3>AI-augmented Junior Full-Stack Developer</h3><span class="when">Nov 2026 &ndash; Present</span></div>
+        <p class="org">1000HILLS AGENCY</p>
+      </li>
+      <li>
+        <div class="row"><h3>Coding &amp; Tech Instructor</h3><span class="when">~2.5 yrs &middot; to Oct 2026</span></div>
+        <p class="org">Taught at universities and high schools</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="education" class="tile" aria-labelledby="h-edu">
+    <h2 id="h-edu" class="sec">Education</h2>
+    <ol class="timeline">
+      <li>
+        <div class="row"><h3>BSc in Information Technology (Networking)</h3><span class="when">Completed 2026</span></div>
+        <p class="org">Adventist University of Central Africa (AUCA)</p>
+      </li>
+      <li>
+        <div class="row"><h3>Mathematics, Physics and Computer Science</h3><span class="when">High school</span></div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="skills" class="tile" aria-labelledby="h-skills">
+    <h2 id="h-skills" class="sec">Skills</h2>
+    <p class="sub">Expert in</p>
+    <dl class="xp">
+      <dt>SEO</dt><dd>Search Engine Optimization</dd>
+      <dt>GEO</dt><dd>Generative Engine Optimization: visibility in AI answers like ChatGPT, Gemini and Perplexity</dd>
+      <dt>AEO</dt><dd>Answer Engine Optimization</dd>
+      <dt>Visibility</dt><dd>Making websites visible on Google and in AI search</dd>
+    </dl>
+    <p class="sub">Deep understanding of</p>
+    <ul class="chips">
+      <li>IoT</li><li>Programming</li><li>OOP</li><li>AI models &amp; the latest AI updates</li><li>Full-stack web development</li><li>Webflow</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="tile" aria-labelledby="h-proj">
+    <h2 id="h-proj" class="sec">Projects</h2>
     <div id="project-list" class="projects"></div>
   </section>
 
-  <section id="contact" class="tile">
-    <p class="tile-label">contact --info</p>
+  <section id="contact" class="tile" aria-labelledby="h-contact">
+    <h2 id="h-contact" class="sec">Contact</h2>
+    <p class="lead">Open to projects, collaborations and opportunities in web development, SEO, GEO and AEO.</p>
+    <a class="btn primary big" href="mailto:ashimwerushingacedrick@gmail.com">Email me &rarr;</a>
     <dl class="contact">
-      <dt>email</dt><dd><a href="mailto:ashimwerushingacedrick@gmail.com">ashimwerushingacedrick@gmail.com</a></dd>
-      <dt>github</dt><dd><a href="https://github.com/rushinga" rel="noopener">github.com/rushinga</a></dd>
-      <dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/cedrick-ashimwe-rushinga/" rel="noopener">linkedin.com/in/cedrick-ashimwe-rushinga</a></dd>
+      <dt>Email</dt><dd><a href="mailto:ashimwerushingacedrick@gmail.com">ashimwerushingacedrick@gmail.com</a></dd>
+      <dt>GitHub</dt><dd><a href="https://github.com/rushinga" rel="noopener">github.com/rushinga</a></dd>
+      <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/cedrick-ashimwe-rushinga/" rel="noopener">linkedin.com/in/cedrick-ashimwe-rushinga</a></dd>
     </dl>
   </section>
 </main>
-<footer class="foot">&copy; <span id="year">2026</span> Cedrick Ashimwe Rushinga</footer>
+<footer class="foot">&copy; <span id="year">2026</span> Cedrick Ashimwe Rushinga &middot; Kigali, Rwanda</footer>
 <script src="assets/main.js" defer></script>
 </body>
 </html>

@@ -14,16 +14,16 @@ const PROJECTS = [
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   list.innerHTML = PROJECTS.map(p => `
     <article class="card">
-      <h3>${p.link ? `<a href="${esc(p.link)}" rel="noopener">${esc(p.name)}</a>` : esc(p.name)}${p.featured ? '<span class="tag">featured</span>' : ""}</h3>
+      <h3>${p.link ? `<a href="${esc(p.link)}" rel="noopener">${esc(p.name)}</a>` : esc(p.name)}${p.featured ? '<span class="tag">Featured</span>' : ""}</h3>
       <p>${esc(p.description)}</p>
-      ${p.stack ? `<p class="stack">stack: ${esc(p.stack)}</p>` : ""}
+      ${p.stack ? `<p class="stack">${esc(p.stack)}</p>` : ""}
     </article>`).join("");
 
   // Theme toggle (dark terminal / light paper), saved in localStorage
   const root = document.documentElement, btn = document.getElementById("theme");
   const sync = () => {
     const light = root.dataset.theme === "light";
-    btn.textContent = light ? "◐ dark" : "◐ light";
+    btn.textContent = light ? "Dark" : "Light";
     btn.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
     document.querySelector('meta[name="theme-color"]').content = light ? "#ffffff" : "#0a0a0a";
   };
