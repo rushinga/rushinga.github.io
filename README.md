@@ -27,3 +27,6 @@ Copy one `<li>…</li>` inside the `experience` or `education` list in `index.ht
 ```bash
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
+
+### Animations
+Linux-style touches live at the bottom of `assets/main.js` and `assets/style.css`: a short boot intro (once per browser session), section commands that type themselves, panels/log lines/chips that reveal on scroll, and `>` hover prompts on buttons. All are skipped for visitors with "reduce motion" turned on, and content stays visible if JavaScript fails.
