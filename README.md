@@ -1,2 +1,29 @@
 # rushinga.github.io
-Cedrick Ashimwe Rushinga - terminal-style portfolio
+
+Personal portfolio of **Cedrick Ashimwe Rushinga** — live at <https://rushinga.github.io>.
+
+A single, terminal-style page in plain HTML/CSS/vanilla JS. No build step: edit a file, commit, push to `main`, and GitHub Pages republishes in a minute or two.
+
+## How to edit content
+
+| What | Where |
+|---|---|
+| Name, headline, whoami, experience, education, skills, contact | `index.html` (each section is a `<section id="...">` block) |
+| Projects | `assets/main.js` → the `PROJECTS` array at the top |
+| Colours, fonts, layout | `assets/style.css` (`:root` = dark terminal, `[data-theme="light"]` = paper mode) |
+| Not-found page | `404.html` |
+
+### Add a project
+Add an object to `PROJECTS` in `assets/main.js`:
+
+```js
+{ name: "my-app", featured: false, description: "One-line summary.", stack: "React · Node", link: "https://..." }
+```
+
+### Add a job or school
+Copy one `<li>…</li>` inside the `experience` or `education` list in `index.html` and change the text. Newest goes first.
+
+### Preview locally
+```bash
+python3 -m http.server 8000   # then open http://localhost:8000
+```

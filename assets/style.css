@@ -1,0 +1,65 @@
+:root{
+  --bg:#0d1210;--win:#121a16;--bar:#1b2520;--fg:#cfe8d6;--dim:#8fb39b;--accent:#7ee2a0;--amber:#f2c46d;--line:#26352d;
+  --head:'Special Elite','Courier Prime','Courier New',Courier,monospace;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;
+}
+[data-theme="light"]{
+  --bg:#efe7d6;--win:#f8f2e4;--bar:#e4d9c2;--fg:#2b2620;--dim:#5e5547;--accent:#1f6b3a;--amber:#8a5a00;--line:#d6c9ae;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 var(--mono);padding:clamp(.5rem,3vw,2.5rem);-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--amber)}
+:focus-visible{outline:2px dashed var(--amber);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--win);padding:.4rem .7rem;z-index:9}
+.window{max-width:860px;margin:0 auto;background:var(--win);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.25);overflow:clip}
+.titlebar{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:.75rem;padding:.55rem .8rem;background:var(--bar);border-bottom:1px solid var(--line)}
+.dots{display:flex;gap:6px}.dots i{width:12px;height:12px;border-radius:50%;display:block}
+.dots .r{background:#ff5f56}.dots .y{background:#ffbd2e}.dots .g{background:#27c93f}
+.title{flex:1;text-align:center;font-family:var(--head);color:var(--dim);font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.theme{font:inherit;font-size:.8rem;background:none;color:var(--accent);border:1px solid var(--line);border-radius:4px;padding:.15rem .5rem;cursor:pointer}
+.theme:hover{color:var(--amber);border-color:var(--amber)}
+.nav{position:sticky;top:2.55rem;z-index:2;display:flex;gap:.25rem 1rem;overflow-x:auto;padding:.45rem .9rem;background:var(--win);border-bottom:1px dashed var(--line);font-size:.82rem;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--dim)}
+.nav a::before{content:"./";color:var(--line)}
+.nav a:hover{color:var(--accent)}
+.screen{padding:clamp(1rem,4vw,2rem)}
+section{margin-bottom:2.2rem}
+.cmd{font-family:var(--head);margin:0 0 .7rem;font-size:1.02rem;word-break:break-word}
+.ps1{color:var(--accent)}
+.cmd.last{margin-top:1.5rem}
+h1{font-family:var(--head);font-weight:400;font-size:clamp(1.7rem,5.5vw,2.6rem);line-height:1.15;margin:.2rem 0 .3rem;color:var(--fg)}
+.headline{color:var(--amber);margin:0 0 .8rem}
+h2{font-size:1rem;margin:0;font-weight:600}
+.at{margin:.1rem 0 0;color:var(--dim)}
+.log{list-style:none;margin:0;padding:0 0 0 .2rem;border-left:2px solid var(--line)}
+.log li{display:grid;grid-template-columns:11.5rem 1fr;gap:.2rem 1rem;padding:.35rem 0 .7rem .9rem}
+.when{color:var(--amber);font-size:.88rem;padding-top:.08rem}
+.note{color:var(--dim);margin:0 0 .4rem}
+.ls{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:.2rem 1rem}
+.ls li{color:var(--accent);font-weight:600}
+.projects{display:grid;gap:.9rem}
+.card{border:1px dashed var(--line);border-radius:6px;padding:.8rem 1rem}
+.card h3{margin:0;font-size:1rem;font-family:var(--head);font-weight:400;color:var(--accent)}
+.card .tag{display:inline-block;margin-left:.5rem;font-family:var(--mono);font-size:.72rem;color:var(--amber);border:1px solid currentColor;border-radius:3px;padding:0 .35rem;vertical-align:middle}
+.card p{margin:.35rem 0}
+.card .stack{color:var(--dim);font-size:.85rem;margin:0}
+.contact{display:grid;grid-template-columns:6rem 1fr;gap:.3rem 1rem;margin:0}
+.contact dt{color:var(--dim)}.contact dt::after{content:":"}
+.contact dd{margin:0;word-break:break-all}
+.cursor{display:inline-block;width:.6em;height:1.1em;vertical-align:-.18em;background:var(--accent);margin-left:2px;animation:blink 1.05s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.foot{text-align:center;color:var(--dim);font-size:.8rem;margin:1.2rem 0 .5rem}
+@media (max-width:600px){
+  body{font-size:14.5px}
+  .log li{grid-template-columns:1fr;gap:0}
+  .contact{grid-template-columns:1fr;gap:0}
+  .contact dd{margin-bottom:.5rem}
+  .nav{top:2.45rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .cursor{animation:none}
+}
