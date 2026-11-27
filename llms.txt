@@ -1,0 +1,25 @@
+# Cedrick Ashimwe Rushinga
+
+> AI-augmented full-stack developer based in Kigali, Rwanda, and expert in SEO, GEO (Generative Engine Optimization) and AEO (Answer Engine Optimization): making websites visible on Google and in AI search.
+
+## Experience
+- AI-augmented Junior Full-Stack Developer, 1000HILLS AGENCY (Nov 2026 - present)
+- Coding & Tech Instructor at universities and high schools (about 2.5 years, up to Oct 2026)
+
+## Education
+- BSc in Information Technology (Networking), Adventist University of Central Africa (AUCA), completed 2026
+- High school: Mathematics, Physics and Computer Science
+
+## Expertise
+- SEO, GEO and AEO: visibility on Google and in AI answers (ChatGPT, Gemini, Perplexity)
+- IoT, programming, object-oriented programming (OOP), AI models and the latest AI updates
+- Full-stack web development, Webflow
+
+## Projects
+- Neror: a Kinyarwanda-first, gamified Bible learning app for youth (12+), built with React Native/Expo
+
+## Contact
+- Website: https://rushinga.github.io/
+- Email: ashimwerushingacedrick@gmail.com
+- GitHub: https://github.com/rushinga
+- LinkedIn: https://www.linkedin.com/in/cedrick-ashimwe-rushinga/
